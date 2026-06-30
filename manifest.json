@@ -1,0 +1,17 @@
+{
+  "name": "Fahrschule TR – Avusturya Ehliyet",
+  "short_name": "Fahrschule TR",
+  "description": "Avusturya Führerschein Klasse B teori sınavı için Almanca sorular + Türkçe açıklama. Çevrimdışı çalışır.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef1f8",
+  "theme_color": "#4f46e5",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
